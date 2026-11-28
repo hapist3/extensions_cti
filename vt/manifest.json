@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Envoyer vers VirusTotal",
+  "version": "1.0.0",
+  "description": "Envoie la sélection (hash, IP, domaine, URL, y compris défangés) vers VirusTotal.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "vt-sender@local.example",
+      "strict_min_version": "115.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  },
+  "permissions": ["contextMenus", "activeTab", "scripting"],
+  "background": { "scripts": ["background.js"] },
+  "commands": {
+    "send-to-virustotal": {
+      "suggested_key": { "default": "Alt+Shift+V" },
+      "description": "Envoyer la sélection vers VirusTotal"
+    }
+  }
+}
